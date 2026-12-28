@@ -1,12 +1,15 @@
 # Jorge Ángel Mejía
 
-**Independent luxury real estate advisor in Tulum**
+**International real estate advisor | Market intelligence & business development**
 
 I advise international buyers and sellers considering property in Tulum and Mexico’s Riviera Maya. I have worked in Riviera Maya real estate since 2012, following an earlier career in advertising, media planning, leisure, and hospitality consulting.
 
-My work focuses on branded residences, hospitality-linked real estate, market analysis, and clear comparisons that help clients evaluate a property against their own priorities. I work in English and Spanish.
+My work focuses on branded residences, hospitality-linked real estate, market analysis, and clear comparisons that help clients evaluate a property against their own priorities. My background in hospitality, advertising and business development informs my approach. I work in English and Spanish.
 
 ## Explore
+
+- [Research by topic and buyer decision](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/#topics)
+- [InMexico interview, November 11, 2026](https://www.inmexico.com/inspiring-people/buying-real-estate-in-tulum-jorge-angel/)
 
 - [Personal website and selected properties](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/)
 - [Tulum market intelligence and real estate insights](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/#insights)

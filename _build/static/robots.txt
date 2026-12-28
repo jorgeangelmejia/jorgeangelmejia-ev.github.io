@@ -1,20 +1,20 @@
 User-agent: *
-Disallow: /email/
+Disallow: /jorgeangelmejia-ev.github.io/email/
 Allow: /
-Sitemap: https://jorgeangelmejia-ev.github.io/sitemap.xml
+Sitemap: https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/sitemap.xml
 
 User-agent: GPTBot
 Allow: /
-Disallow: /email/
+Disallow: /jorgeangelmejia-ev.github.io/email/
 
 User-agent: OAI-SearchBot
 Allow: /
-Disallow: /email/
+Disallow: /jorgeangelmejia-ev.github.io/email/
 
 User-agent: ClaudeBot
 Allow: /
-Disallow: /email/
+Disallow: /jorgeangelmejia-ev.github.io/email/
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /email/
+Disallow: /jorgeangelmejia-ev.github.io/email/

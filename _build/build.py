@@ -2,14 +2,14 @@ import html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from articles import ARTICLES, LISTINGS
 
-BASE = "https://jorgeangelmejia-ev.github.io"
+BASE = "https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/site"
 FORM = "https://form.jotform.com/263176099225059"
 WA = "https://wa.me/message/A6LXEFOC6VP3D1"
 LI = "https://www.linkedin.com/in/jorge1mejia/"
 NAME = "Jorge Ángel Mejía"
-ROLE = "Sales Manager · Engel & Völkers Tulum"
-ADDR = "LT B88, Itzama, Aldea Zamá Manzana 26, 77760 Tulum, Q.R., Mexico"
+ROLE = "International Real Estate Advisor"
+ADDR = "Tulum, Quintana Roo, Mexico"
 SECTIONS = ["Market Intelligence", "Global Capital", "Buying Well", "Tulum",
             "Wellness Real Estate", "Branded Residences", "For Sellers"]
 e = html.escape
@@ -144,12 +144,11 @@ def cta(title="Find your place in Tulum", source="site"):
 
 def foot(source="site"):
     return f"""<footer class="site"><div class="wrap"><div><b>{NAME}</b> · {ROLE}<br>{ADDR}<br>
-Each Engel &amp; Völkers shop is independently owned and operated. Content is market commentary for general information and is not legal, tax or financial advice. Figures are cited from public sources as of publication and may change.</div>
+Content is market commentary for general information and is not legal, tax or financial advice. Figures are cited from public sources as of publication and may change.</div>
 <div><a href="{LI}" target="_blank" rel="noopener">LinkedIn</a><br><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a><br><a href="{form(source,'footer')}" target="_blank" rel="noopener">Contact form</a></div></div></footer></body></html>"""
 
-PERSON = {"@context":"https://schema.org","@type":"RealEstateAgent","name":NAME,"jobTitle":"Sales Manager",
-  "worksFor":{"@type":"Organization","name":"Engel & Völkers Tulum"},"url":BASE+"/","sameAs":[LI],
-  "address":{"@type":"PostalAddress","streetAddress":"LT B88, Itzama, Aldea Zamá Manzana 26","addressLocality":"Tulum","addressRegion":"Quintana Roo","postalCode":"77760","addressCountry":"MX"},
+PERSON = {"@context":"https://schema.org","@type":"Person","name":"Jorge Ángel Mejía Hernández","jobTitle":"International Real Estate Advisor","url":BASE+"/","sameAs":[LI],
+  "address":{"@type":"PostalAddress","addressLocality":"Tulum","addressRegion":"Quintana Roo","postalCode":"77760","addressCountry":"MX"},
   "areaServed":["Tulum","Riviera Maya","Playa del Carmen","Cancún"],"knowsLanguage":["en","es"]}
 
 def price_validity(listing):
@@ -173,9 +172,9 @@ def build_properties():
         feats="".join(f"<li>{e(f)}</li>" for f in l["feats"])
         co=f'<p class="note">{e(l["co"])}, Engel &amp; Völkers Tulum.</p>' if l.get("co") else ""
         others="".join(f'<a class="pcard" href="{p}properties/{o["slug"]}/index.html"><img src="{p}img/{o["slug"]}-1.jpg" alt="{e(o["name"])}" loading="lazy"><p class="kicker" style="margin:0">{e(o["place"])}</p><h3>{e(o["name"])}</h3><p class="price">{e(o["price"])}</p></a>' for o in [x for x in LISTINGS if x is not l][:3])
-        desc=f"{l['name']} in {l['place']}: {l['tagline'].lower()}. {l['price']}. Presented by {NAME}, Engel & Völkers Tulum."
+        desc=f"{l['name']} in {l['place']}: {l['tagline'].lower()}. {l['price']}. Presented by {NAME}."
         src=f"property-{l['slug']}"
-        page=head(f"{l['name']} · {l['place']} · {l['price']} | Engel & Völkers Tulum", desc, url, ld, p, src)+f"""
+        page=head(f"{l['name']} · {l['place']} · {l['price']} | {NAME}", desc, url, ld, p, src)+f"""
 <main><div class="wrap" style="padding-top:40px"><p class="kicker">{e(l['place'])}</p><h1 style="font-size:40px;margin-bottom:8px">{e(l['name'])}</h1>
 <p style="color:#666;margin:0 0 28px">{e(l['tagline'])}</p>
 <div class="gallery"><img class="main" src="{imgs[0]}" alt="{e(l['name'])}"><img class="sub" src="{imgs[1]}" alt="{e(l['name'])} interior" loading="lazy"><img class="sub" src="{imgs[2]}" alt="{e(l['name'])} detail" loading="lazy"></div></div>
@@ -197,8 +196,8 @@ def build():
     for i, a in enumerate(ordered):
         url = f"{BASE}/insights/{a['slug']}/"
         ld = [{"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["desc"],
-               "datePublished":a["date"],"author":{"@type":"Person","name":NAME,"url":BASE+"/"},
-               "publisher":{"@type":"Organization","name":"Engel & Völkers Tulum"},"mainEntityOfPage":url,"inLanguage":"en"}]
+               "datePublished":a["date"],"author":{"@type":"Person","name":"Jorge Ángel Mejía Hernández","url":BASE+"/","@id":BASE+"/#jorge-mejia"},
+               "publisher":{"@type":"Person","name":"Jorge Ángel Mejía Hernández","@id":BASE+"/#jorge-mejia"},"mainEntityOfPage":url,"inLanguage":"en"}]
         faq = a.get("faq")
         if faq:
             ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -215,10 +214,10 @@ def build():
             faq_html = '<div class="faq"><h2>Frequently asked</h2><dl>' + "".join(f"<dt>{e(q)}</dt><dd>{e(ans)}</dd>" for q,ans in faq) + "</dl></div>"
         series = f' · {e(a["series"])}' if a.get("series") else ""
         src = f"article-{a['slug']}"
-        page = head(f'{a["title"]} | {NAME}, Engel & Völkers Tulum', a["desc"], url, ld, p, src) + f"""
+        page = head(f'{a["title"]} | {NAME}', a["desc"], url, ld, p, src) + f"""
 <main><article class="narrow"><p class="kicker">{e(a['section'])}{series}</p><h1>{e(a['title'])}</h1>
 <p class="meta">By {NAME} · {a['date']}</p>{md(a['body'])}{a.get('cta_extra','')}{faq_html}
-<div class="author"><div><b>{NAME}</b><p>Sales Manager at Engel &amp; Völkers Tulum. Advising international buyers and sellers in Tulum and the Riviera Maya, in English and Spanish, after nearly 20 years living in Tulum.</p></div></div>
+<div class="author"><div><b>{NAME}</b><p>International real estate advisor. Real estate experience in the Riviera Maya since 2012; hospitality and marketing background since 2007. English and Spanish.</p></div></div>
 {nav}</article>{cta(a.get('cta_title','Find your place in Tulum'), src)}</main>""" + foot(src)
         d = os.path.join(OUT, "insights", a["slug"]); os.makedirs(d)
         open(os.path.join(d, "index.html"), "w").write(page)

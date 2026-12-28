@@ -2,8 +2,7 @@
   "schema_version": 1,
   "owner": {
     "name": "Jorge Ángel Mejía Hernández",
-    "title": "Sales Manager and Real Estate Advisor",
-    "brokerage": "Engel & Völkers Tulum",
+    "title": "International Real Estate Advisor | Market Intelligence & Business Development",
     "market": [
       "Tulum",
       "Riviera Maya"
@@ -12,17 +11,19 @@
       "en",
       "es"
     ],
-    "website": "https://jorgeangelmejia-ev.github.io/",
+    "website": "https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/",
     "linkedin": "https://www.linkedin.com/in/jorge1mejia/",
-    "official_profile": "https://evtulum.com/agent/jorge-mejia",
-    "spanish_profile_url": "https://jorgeangelmejia-ev.github.io/es/"
+    "spanish_profile_url": "https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/es/",
+    "github": "https://github.com/jorgeangelmejia",
+    "instagram": "https://www.instagram.com/jorge1mejia/",
+    "description": "Jorge Ángel Mejía Hernández writes about luxury real estate, market intelligence and cross-border property decisions in Tulum and the Riviera Maya, drawing on real estate experience since 2012 and a background in hospitality, advertising and business development."
   },
   "linkedIn_publications": [
     {
       "title": "Casa Escocesa: a Tulum winter home for Canadian snowbirds",
       "published_at": "2026-11-24",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530994164810022912/",
-      "canonical_property_url": "https://jorgeangelmejia-ev.github.io/properties/casa-escocesa/",
+      "canonical_property_url": "https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/properties/casa-escocesa/",
       "campaign": "nexus-weekly",
       "source": "LinkedIn public post"
     }

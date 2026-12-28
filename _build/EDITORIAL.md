@@ -1,6 +1,6 @@
 # Editorial system — jorgeangelmejia-ev.github.io
 
-Owner: Jorge Ángel Mejía, Sales Manager, Engel & Völkers Tulum.
+Owner: Jorge Ángel Mejía Hernández — international real estate advisor, market intelligence and business development.
 Goal: organically attract qualified buyers for Tulum / Riviera Maya property through SEO (Google), GEO (AI assistants citing the site) and AEO (direct answers).
 
 ## Priority audiences (rotate one per article)
@@ -11,12 +11,20 @@ Goal: organically attract qualified buyers for Tulum / Riviera Maya property thr
 5. Global lifestyle buyers (Mykonos, Ibiza, Miami, Tulum crossover): beachfront estates, Hotel Zone, Casa Carolina / Casa Chic.
 
 ## Pillars (rotate)
-Market intelligence · Buying well (legal, FX, fideicomiso, costs) · Neighbourhood guides (Aldea Zamá, La Veleta, Región 15, Hotel Zone, Tankah, Akumal) · Branded residences · Wellness real estate · For sellers · Property spotlights (only listings in articles.py LISTINGS).
+Market intelligence · Buying well (legal, FX, fideicomiso, costs) · Neighbourhood guides (Aldea Zamá, La Veleta, Región 15, Hotel Zone, Tankah, Akumal) · Branded residences · Wellness real estate · For sellers · Property spotlights (only listings in articles.py LISTINGS, after checking authority, availability and price). · Business development and leadership.
+
+## 2027 authority standard
+- Group the existing library into six buyer/partner decision topics on the homepage; do not generate one page per prompt variant.
+- Publish original analysis, evidence and dated sources across an owned page and coordinated LinkedIn formats. Attribute case studies accurately; obtain consent before using identifiable client information.
+- Use the canonical project URL, consistent author identity and relevant internal links. Structured data describes visible content; it does not guarantee AI citation. Maintain llms.txt only as an optional index.
+- Use a neutral professional descriptor, not an unverified employer, licensing or independent-business status. Preserve documented historical employer affiliations as historical facts.
+- Confirm publishing permission and property facts; never promise returns or infer citizenship through purchase.
+- Before running deploy.sh, reconcile standalone public content and manually changed inventory with the generator; do not overwrite them blindly.
 
 ## NEXUS-5 | TIKKUN rotation (one per article, never the same twice in a row)
 - N — Narrative shift: reframe Tulum/Riviera Maya from hype to governed opportunity (planning status, PDU, title, permits).
 - E — Evidence stack: data pieces (prices per m², rental data, market reports) with named, dated sources.
-- X — Cross-border nodes: written for one feeder market (MSP, Chicago, Canada, Cayman, Mykonos/Ibiza/Miami) or E&V shop.
+- X — Cross-border nodes: written for one feeder market (MSP, Chicago, Canada, Cayman, Mykonos/Ibiza/Miami) or professional partner.
 - U — Utility assets: checklists, buyer guides, due-diligence briefs the reader can act on.
 - S — Signal amplification: synthesis of recent articles + one clear CTA (the form), built for LinkedIn sharing.
 TIKKUN = trust repair: document better than others promise. No hype, no invented scarcity, due diligence on every project named.

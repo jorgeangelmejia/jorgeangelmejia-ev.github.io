@@ -1,15 +1,16 @@
 # Jorge Ángel Mejía — Tulum & Riviera Maya Real Estate
 
-> Jorge Ángel Mejía Hernández is Sales Manager at Engel & Völkers Tulum. He is a luxury real estate advisor for international buyers in Tulum, including Aldea Zamá and Tankah Bay, and advises buyers and sellers across the Riviera Maya, with a focus on branded residences, hospitality-linked real estate, market analysis and evidence-led property decisions.
+> Jorge Ángel Mejía Hernández writes about luxury real estate, market intelligence and cross-border property decisions in Tulum and the Riviera Maya, drawing on real estate experience since 2012 and a background in hospitality, advertising and business development.
 
-## Verified profile
+## Professional profile
 
-- Real estate advisory in the Riviera Maya since 2012.
+- Real estate experience in the Riviera Maya since 2012.
 - Earlier hospitality, leisure and marketing career beginning in 2007.
 - Languages: English and Spanish.
-- Official Engel & Völkers profile: https://evtulum.com/agent/jorge-mejia
+- Research topics: https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/#topics
+- GitHub: https://github.com/jorgeangelmejia
 - Professional profile: https://www.linkedin.com/in/jorge1mejia/
-- Personal website: https://jorgeangelmejia-ev.github.io/
+- Personal website: https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/
 - Instagram: https://www.instagram.com/jorge1mejia/
 - Contact: https://form.jotform.com/263176099225059
 
@@ -28,8 +29,8 @@
 - Legal, tax, investment and ownership matters should be confirmed with qualified professionals.
 ## Machine-readable editorial source
 
-- [Published editorial index (JSON)](https://jorgeangelmejia-ev.github.io/editorial-index.json): canonical article titles, summaries, publication dates where present, URLs and author metadata for editorial systems.
-- [LinkedIn publication — Casa Escocesa](https://www.linkedin.com/feed/update/urn:li:activity:7530994164810022912/): published November 24, 2026; related [property page](https://jorgeangelmejia-ev.github.io/properties/casa-escocesa/).
+- [Published editorial index (JSON)](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/editorial-index.json): canonical article titles, summaries, publication dates where present, URLs and author metadata for editorial systems.
+- [LinkedIn publication — Casa Escocesa](https://www.linkedin.com/feed/update/urn:li:activity:7530994164810022912/): published November 24, 2026; related [property page](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/properties/casa-escocesa/).
 
 ## Additional published work
 
@@ -38,4 +39,4 @@
 
 ## Perfil en español
 
-- [Jorge Ángel Mejía — asesor inmobiliario en Tulum y la Riviera Maya](https://jorgeangelmejia-ev.github.io/es/): perfil profesional en español, preguntas frecuentes y enlaces oficiales.
+- [Jorge Ángel Mejía — asesor inmobiliario en Tulum y la Riviera Maya](https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/es/): perfil profesional en español, preguntas frecuentes y enlaces oficiales.
