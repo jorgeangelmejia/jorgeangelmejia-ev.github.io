@@ -300,14 +300,14 @@ Luxury is evolving from decoration to cultural identity, from possession to expe
 # ---------------- SELLERS ----------------
 dict(slug="selling-property-in-tulum", section="For Sellers", date="2026-10-14",
 title="Your Property Is in Tulum. Your Buyer May Be Anywhere.",
-desc="How OMNI MLS and the Engel & Völkers international network help Tulum sellers reach qualified buyers, and why pricing still comes first.",
+desc="How OMNI MLS and international referral networks help Tulum sellers reach qualified buyers, and why pricing still comes first.",
 body="""Most property owners ask two questions when deciding to sell: how much is my property worth, and where will it be advertised? Both matter. A third deserves more attention: who is most likely to buy it, and what is our strategy to reach that person?
 
 You may own a villa in Aldea Zamá, a contemporary home in Región 15 or a beachfront residence in Tankah Bay. Your next buyer could be in Mexico City, Miami, Toronto or Vancouver, already working with an advisor they trust.
 
 ## How the systems work
 
-OMNI MLS facilitates collaboration among participating real estate professionals, and eligible exclusive listings can qualify for distribution through international property portals. Engel & Völkers adds an international network of advisors, relationships and cross-border referrals.
+OMNI MLS facilitates collaboration among participating real estate professionals, and eligible exclusive listings can qualify for distribution through international property portals. Advisors can also reach buyers through cross-border referrals.
 
 ## What exposure cannot do
 
@@ -662,6 +662,57 @@ faq=[("How warm is Tulum in January compared with Minneapolis?","Based on 1991�
      ("What is wellness real estate?","The Global Wellness Institute defines it as built environments proactively designed, built and operated to support the holistic health of occupants. It estimates the global market at USD 876 billion in 2025."),
      ("Is there sargassum in Tulum in winter?","Early winter is usually calmer, but 2026 was a record season and forecasts cited in August 2026 warned arrivals could begin as early as January 2027. Check current beach conditions shortly before travelling.")]),
 
+dict(slug="chicago-buyers-branded-residence-or-private-villa-riviera-maya", section="Branded Residences", date="2026-12-28",
+title="Branded Residence or Private Villa? What Chicago Buyers Should Compare in Tulum and the Riviera Maya",
+desc="Branded residence or private villa in Tulum and the Riviera Maya? A Chicago buyer's comparison of premiums, fees, flights via Cancún and resale.",
+body="""For most Chicago buyers, the choice between a branded residence and a private villa in Tulum or the Riviera Maya comes down to one trade-off: a brand sells managed certainty at a premium, while a villa offers more space, privacy and control for the money, with more of the management left to you. Neither is better in the abstract. The right answer depends on how many weeks you will actually spend there, how you will arrive from O'Hare and how much of the property you want someone else to run.
+
+## Why is this question coming up for Chicago buyers now?
+
+Chicago buyers know branded living well at home, and the Riviera Maya pipeline is growing. A 2025 study by Onirius Hospitality Advisors, reported by Mexico News Daily, ranked Mexico as the fourth-largest branded residences market in the world, with more than 50 projects in operation or development, and projected that the number of branded residences in the Riviera Maya will grow 233% over five years.
+
+There is also a local connection. Mandarin Oriental confirmed on 24 November 2026 that it had broken ground at Kanai, between Cancún and Playa del Carmen, with 49 residences of three to seven bedrooms and a resort targeted for 2028. Its culinary programme is led by Chicago's own Grant Achatz and The Alinea Group, which I covered in a previous article on this site.
+
+## What does the brand premium actually buy?
+
+The same Onirius study found that branded residences can sell for 30% to 60% more than comparable non-branded developments. That range is wide, and it is a market average, not a price list. Before paying it, separate what the brand delivers from what the location delivers:
+
+- Operations: housekeeping, maintenance and security while you are in Chicago for the other ten months.
+- Access: residents' clubs, beach clubs, dining and spa, and whether these are included in fees or billed separately.
+- Standards: a written operating agreement that defines service levels, instead of a promise in a brochure.
+- Rental: whether the operator runs a rental programme, what share of revenue it keeps and what rules apply to owner use.
+
+If a project cannot show you those terms in writing, you are paying for the name alone.
+
+> A brand is worth paying for when it is written into the contract. When it is only on the sales gallery wall, it is marketing.
+
+## When does a private villa make more sense?
+
+A private villa usually wins when you want more square footage, a garden or a beach of your own, and the freedom to set your own rules on guests, renovation and rental. The trade-off is that you, or a manager you hire, carry the work: staff, utilities, maintenance, insurance and the condition of the house between visits.
+
+On the beachfront, the comparison becomes very concrete. A home such as Casa Escocesa, a four-bedroom estate on titled land with 20 metres of Caribbean frontage in Tankah Bay, offers a kind of privacy that a shared amenity programme cannot. The questions shift accordingly: title, the federal maritime zone, permits and who will look after the property when you are not there.
+
+## How do flights from Chicago change the decision?
+
+Most Chicago owners will arrive through Cancún. American, United and Frontier have served O'Hare–Cancún nonstop, while United has already ended its Chicago service to Tulum's airport. Capacity is also tightening this winter: according to the Anáhuac Cancún tourism research centre (STARC), as summarised by Riviera Maya News and Travelers Today, scheduled US seats to Cancún, Cozumel and Tulum for December 2026 to March 2027 are down 12.4% year on year, and O'Hare alone loses 54,335 seats.
+
+That matters for both options. A Kanai address sits much closer to Cancún airport than the Tulum Hotel Zone, which favours short, frequent stays. A villa in Tulum or Tankah suits owners who come for longer and accept a longer transfer. Book fares early, and choose the location by the trip you will repeat every winter.
+
+## What should you compare before you sign?
+
+- Total annual cost: maintenance fees, brand or service fees, reserve funds, property tax (predial), insurance and, for a villa, staff and repairs.
+- Delivery risk: for a pre-construction branded project, the separate dates for your residence, the amenities and the hotel, and what the contract says about delays.
+- Resale rules: whether resale requires developer or operator consent, and what happens to services if the operator changes.
+- Ownership structure: in Mexico's restricted coastal zone, foreign buyers typically hold property through a bank trust (fideicomiso) or a Mexican company. Confirm the structure with a Mexican notary and your US tax advisor.
+- Rental assumptions: ask for actual operating figures, not projections, before you count income in your budget.
+
+## The bottom line
+
+A branded residence suits Chicago buyers who value predictability, short stays and services they will genuinely use, and who accept a premium for them. A private villa suits buyers who want space, privacy and control and are prepared to organise the management. Start with how your family will use the home, test the brand promise against the documents, and price the trip from O'Hare as part of the decision.""",
+faq=[("Are branded residences more expensive than private villas in the Riviera Maya?","Generally, yes. A 2025 Onirius Hospitality Advisors study reported by Mexico News Daily found that branded residences can sell for 30% to 60% more than comparable non-branded developments. The premium varies by project, so compare what the brand includes in writing."),
+     ("Is there a direct flight from Chicago to Tulum?","Not at the time of writing. United has ended its Chicago service to Tulum International Airport. American, United and Frontier have flown O'Hare to Cancún nonstop, and most Chicago owners reach Tulum or Kanai by road from Cancún airport."),
+     ("Can Americans buy a branded residence or beachfront villa in Mexico?","Yes. In Mexico's restricted coastal zone, foreign buyers typically hold residential property through a bank trust (fideicomiso) or a Mexican company. Confirm the structure, title and permits with a Mexican notary and your tax advisor."),
+     ("What should I ask a branded residence developer before reserving?","Ask for the operating agreement, a current budget of recurring fees, separate delivery dates for the residence and amenities, rental programme terms and the resale rules, including any consent the developer or operator must give.")]),
 ]
 
 LISTINGS = [
@@ -707,7 +758,7 @@ dict(slug="miraluna-ph-335", name="Miraluna PH 335", place="Lúum Zamá, Tulum",
   specs=[("Bedrooms","3"),("Bathrooms","3 + 2"),("Construction","1,967 sq ft"),("Total private area","268 m² · 2,888 sq ft")],
   text="A three-bedroom residence in the private jungle community of Lúum Zamá, with generous interiors that open onto covered, open-air and pergola terraces. Miraluna adds a rooftop infinity pool, cenote-style pool, fitness pavilion, coworking and 24-hour security, while Lúum Zamá offers its yoga palapa, clubhouse, spa, temazcal and trails.",
   feats=["Multiple covered, open-air and pergola terraces","Rooftop infinity pool and cenote-style pool","Fitness pavilion and coworking spaces","Lúum Zamá yoga palapa, spa, temazcal and trails","Laundry, storage room and parking within the condominium"]),
-dict(slug="casa-purusha", name="Casa Purusha", place="Región 15, Tulum", price="USD 430,000",
+dict(slug="casa-purusha", name="Casa Purusha", place="Región 15, Tulum", price="USD 399,000",
   tagline="Private tropical residence around a central pool",
   specs=[("Bedrooms","4"),("Bathrooms","3 + 1"),("Construction","212 m² · 2,282 sq ft"),("Lot","472 m² · 5,081 sq ft")],
   text="A four-bedroom residence in Tulum's Región 15, arranged around a private pool that links the bedrooms, terraces and social areas. Warm natural woods, chukum-style finishes and handmade details set a relaxed tropical tone. Delivered furnished and turnkey, it suits a primary residence, second home or vacation rental.",
