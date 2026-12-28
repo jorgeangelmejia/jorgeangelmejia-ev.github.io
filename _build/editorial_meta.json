@@ -49,5 +49,20 @@
       "review_status": "legacy_legal_review_required",
       "review_note": "Contains absolute legal assurances and older Mexico ownership guidance; do not republish unchanged. Direct readers to independent Mexican counsel."
     }
+  ],
+  "standalone": [
+    {
+      "path": "insights/the-luxury-brand-paradox/",
+      "kicker": "New · Leadership & Market Intelligence",
+      "title": "The Luxury Brand Paradox: When Prestige Becomes a Substitute for Business Strategy",
+      "card_desc": "Why international recognition, inventory and administrative control cannot replace qualified demand and accountable leadership.",
+      "summary": "Why luxury real estate brokerages must move beyond prestige, inventory and administrative control to generate demand and rebuild investor trust in Tulum.",
+      "topic": "Business Development & Leadership",
+      "date": "2026-12-15"
+    },
+    {
+      "path": "mexico-beyond-borders/",
+      "note": "Mexico Beyond Borders issue files, kept as published; not listed."
+    }
   ]
 }

@@ -13,6 +13,13 @@ Goal: organically attract qualified buyers for Tulum / Riviera Maya property thr
 ## Pillars (rotate)
 Market intelligence · Buying well (legal, FX, fideicomiso, costs) · Neighbourhood guides (Aldea Zamá, La Veleta, Región 15, Hotel Zone, Tankah, Akumal) · Branded residences · Wellness real estate · For sellers · Property spotlights (only listings in articles.py LISTINGS, after checking authority, availability and price). · Business development and leadership.
 
+## Brand identity (since 2026-12-28)
+- Jorge no longer works with Engel & Völkers. Publish only under his own name: "Jorge Ángel Mejía · International Real Estate Advisor", Tulum, Quintana Roo. No E&V logos, colours named as E&V, office address, network claims, Private Office, GG magazine or "independently owned and operated" disclaimer.
+- Contact: topdog213@gmail.com, WhatsApp https://wa.me/message/A6LXEFOC6VP3D1, the Jotform form. Privacy notice: /privacidad/ (Jorge is the data controller).
+- Canonical site: https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/ (repository jorgeangelmejia/jorgeangelmejia-ev.github.io).
+- Mention E&V only as a past employer when a historical fact requires it.
+- Hand-written pages that the generator must keep (copied unchanged and listed) go in `_build/editorial_meta.json` under "standalone".
+
 ## 2027 authority standard
 - Group the existing library into six buyer/partner decision topics on the homepage; do not generate one page per prompt variant.
 - Publish original analysis, evidence and dated sources across an owned page and coordinated LinkedIn formats. Attribute case studies accurately; obtain consent before using identifiable client information.

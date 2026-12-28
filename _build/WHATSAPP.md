@@ -1,4 +1,4 @@
-# NEXUS WhatsApp Playbook (Jorge Mejía · E&V Tulum)
+# NEXUS WhatsApp Playbook (Jorge Ángel Mejía · International Real Estate Advisor, Tulum)
 
 THE RULE — every WhatsApp message ends with exactly TWO questions:
 - Q1 open (engagement): invites them to talk about themselves — what they picture, what matters, what worries them. Never yes/no.
@@ -8,10 +8,10 @@ Format: 2–4 short lines, the lead's language, first name, no emojis except at 
 ## Templates (EN / ES)
 
 M0 · Welcome (same day, only if they gave a phone)
-EN: Hi {first}, Jorge from Engel & Völkers Tulum — thank you for reaching out. I'll keep this simple and useful.
+EN: Hi {first}, this is Jorge Ángel Mejía in Tulum — thank you for reaching out. I'll keep this simple and useful.
 What made Tulum come onto your radar right now?
 And would a 15-min video call, a private viewing, or a short curated list by email suit you best to start?
-ES: Hola {first}, soy Jorge de Engel & Völkers Tulum — gracias por escribirnos. Lo haré simple y útil.
+ES: Hola {first}, soy Jorge Ángel Mejía, en Tulum — gracias por escribirme. Lo haré simple y útil.
 ¿Qué hizo que Tulum entrara en su radar justo ahora?
 ¿Le acomoda más empezar con una videollamada de 15 min, una visita privada o una lista curada por correo?
 

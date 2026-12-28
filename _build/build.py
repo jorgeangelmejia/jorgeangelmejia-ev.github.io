@@ -10,6 +10,8 @@ LI = "https://www.linkedin.com/in/jorge1mejia/"
 NAME = "Jorge Ángel Mejía"
 ROLE = "International Real Estate Advisor"
 ADDR = "Tulum, Quintana Roo, Mexico"
+EMAIL = "topdog213@gmail.com"
+PRIVACY = "privacidad/index.html"
 SECTIONS = ["Market Intelligence", "Global Capital", "Buying Well", "Tulum",
             "Wellness Real Estate", "Branded Residences", "For Sellers"]
 e = html.escape
@@ -142,12 +144,12 @@ def cta(title="Find your place in Tulum", source="site"):
 <p>Tell me what you are looking for and I will come back with a considered answer, not a list of listings.</p>
 <a class="btn" href="{form(source,'cta')}" target="_blank" rel="noopener">Start the conversation</a><a class="btn-outline" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></section>"""
 
-def foot(source="site"):
+def foot(source="site", prefix=""):
     return f"""<footer class="site"><div class="wrap"><div><b>{NAME}</b> · {ROLE}<br>{ADDR}<br>
 Content is market commentary for general information and is not legal, tax or financial advice. Figures are cited from public sources as of publication and may change.</div>
-<div><a href="{LI}" target="_blank" rel="noopener">LinkedIn</a><br><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a><br><a href="{form(source,'footer')}" target="_blank" rel="noopener">Contact form</a></div></div></footer></body></html>"""
+<div><a href="{LI}" target="_blank" rel="noopener">LinkedIn</a><br><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a><br><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="{form(source,'footer')}" target="_blank" rel="noopener">Contact form</a><br><a href="{prefix}{PRIVACY}">Privacy notice · Aviso de privacidad</a></div></div></footer></body></html>"""
 
-PERSON = {"@context":"https://schema.org","@type":"Person","name":"Jorge Ángel Mejía Hernández","jobTitle":"International Real Estate Advisor","url":BASE+"/","sameAs":[LI],
+PERSON = {"@context":"https://schema.org","@type":"Person","name":"Jorge Ángel Mejía Hernández","jobTitle":"International Real Estate Advisor","url":BASE+"/","email":EMAIL,"sameAs":[LI],
   "address":{"@type":"PostalAddress","addressLocality":"Tulum","addressRegion":"Quintana Roo","postalCode":"77760","addressCountry":"MX"},
   "areaServed":["Tulum","Riviera Maya","Playa del Carmen","Cancún"],"knowsLanguage":["en","es"]}
 
@@ -170,7 +172,7 @@ def build_properties():
             ld[0]["offers"]["priceValidUntil"]=l["price_valid_until"]
         specs="".join(f"<div><span>{e(a)}</span><b>{e(b)}</b></div>" for a,b in l["specs"])+f"<div><span>Price</span><b>{e(l['price'])}</b></div>"
         feats="".join(f"<li>{e(f)}</li>" for f in l["feats"])
-        co=f'<p class="note">{e(l["co"])}, Engel &amp; Völkers Tulum.</p>' if l.get("co") else ""
+        co=f'<p class="note">{e(l["co"])}.</p>' if l.get("co") else ""
         others="".join(f'<a class="pcard" href="{p}properties/{o["slug"]}/index.html"><img src="{p}img/{o["slug"]}-1.jpg" alt="{e(o["name"])}" loading="lazy"><p class="kicker" style="margin:0">{e(o["place"])}</p><h3>{e(o["name"])}</h3><p class="price">{e(o["price"])}</p></a>' for o in [x for x in LISTINGS if x is not l][:3])
         desc=f"{l['name']} in {l['place']}: {l['tagline'].lower()}. {l['price']}. Presented by {NAME}."
         src=f"property-{l['slug']}"
@@ -183,9 +185,45 @@ def build_properties():
 <p><a class="btn" href="{form(src,'brochure')}" target="_blank" rel="noopener">Request the brochure and a private viewing</a></p>{co}
 <p class="note">Information deemed reliable but not guaranteed. Price and availability subject to change without notice. Prices in Mexican pesos are subject to the exchange rate agreed at signing. Measurements are approximate and must be verified against the relevant documentation.</p></div>
 <section class="block"><div class="wrap"><div class="sec-title"><p class="kicker">Also available</p><h2>More residences</h2></div><div class="pgrid">{others}</div></div></section>
-{cta('Find your place in Tulum', src)}</main>"""+foot(src)
+{cta('Find your place in Tulum', src)}</main>"""+foot(src, p)
         d=os.path.join(OUT,"properties",l["slug"]); os.makedirs(d)
         open(os.path.join(d,"index.html"),"w").write(page)
+
+def build_privacy():
+    """Aviso de privacidad integral (Spanish, with English translation). Responsible party: Jorge Ángel Mejía Hernández."""
+    url = f"{BASE}/privacidad/"
+    p = "../"
+    es = """<h1>Aviso de privacidad</h1>
+<p class="meta">Última actualización: 28 de diciembre de 2026</p>
+<h2>Responsable</h2>
+<p>Jorge Ángel Mejía Hernández, asesor inmobiliario internacional, con domicilio en Tulum, Quintana Roo, México (en adelante, «el Responsable»), es responsable del tratamiento de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. Contacto: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<h2>Datos personales que tratamos</h2>
+<ul><li>Identificación y contacto: nombre, correo electrónico, teléfono o WhatsApp, país y ciudad de residencia.</li>
+<li>Preferencias inmobiliarias: tipo de propiedad, zona, rango de presupuesto, fechas de viaje y la información que usted comparta en formularios, correos o mensajes.</li>
+<li>Datos de navegación limitados: la página y el enlace por el que nos contactó (parámetros como <i>source</i> y <i>placement</i>). Este sitio no utiliza cookies propias de publicidad.</li></ul>
+<p>No solicitamos datos personales sensibles. Le pedimos no enviarlos por estos medios.</p>
+<h2>Finalidades</h2>
+<p><b>Necesarias para el servicio que usted solicita:</b> responder a su consulta; identificar propiedades que se ajusten a sus criterios; organizar llamadas y visitas; acompañar la compra, venta o renta, incluida la coordinación con notarios, propietarios, desarrolladores y asesores que participen en su operación.</p>
+<p><b>Adicionales (puede negarse sin que ello afecte el servicio):</b> enviarle reportes de mercado, artículos y propiedades por correo o WhatsApp; y medir qué contenidos y campañas generan contactos. Para negarse, escriba «baja» en respuesta a cualquier correo o envíe un mensaje a <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<h2>Con quién compartimos sus datos</h2>
+<p>Solo cuando es necesario para el servicio que usted solicitó: notarios, propietarios, desarrolladores, administradores y asesores inmobiliarios que participen en su operación. Utilizamos proveedores que tratan datos por nuestra cuenta, como formularios en línea (Jotform), correo y almacenamiento (Google), mensajería (WhatsApp) y herramientas de gestión de contactos; algunos de ellos pueden alojar información fuera de México. No vendemos sus datos personales.</p>
+<h2>Sus derechos (ARCO) y revocación</h2>
+<p>Usted puede acceder, rectificar, cancelar u oponerse al tratamiento de sus datos, así como revocar su consentimiento o limitar su uso, enviando una solicitud a <a href="mailto:{EMAIL}">{EMAIL}</a> con su nombre, el derecho que desea ejercer y un medio para responderle. Le responderemos dentro de los plazos que establece la ley. Si considera que su derecho no fue atendido, puede acudir a la autoridad competente en materia de protección de datos personales, actualmente la Secretaría Anticorrupción y Buen Gobierno.</p>
+<h2>Cambios a este aviso</h2>
+<p>Cualquier cambio se publicará en esta página, indicando la fecha de actualización.</p>"""
+    en = """<h2 id="en">Privacy notice (English translation)</h2>
+<p>Jorge Ángel Mejía Hernández, international real estate advisor based in Tulum, Quintana Roo, Mexico, is responsible for your personal data under Mexico's Federal Law on the Protection of Personal Data Held by Private Parties. Contact: <a href="mailto:{EMAIL}">{EMAIL}</a>. The Spanish version above prevails.</p>
+<ul><li><b>Data:</b> name, email, phone or WhatsApp, country and city; property preferences, budget range, travel dates and anything you share in forms, emails or messages; the page and link through which you contacted us. We do not ask for sensitive personal data.</li>
+<li><b>Purposes needed for the service you request:</b> answering your enquiry, finding suitable properties, arranging calls and viewings, and supporting a purchase, sale or rental, including coordination with notaries, owners, developers and advisors involved.</li>
+<li><b>Additional purposes you may refuse:</b> market reports, articles and property updates by email or WhatsApp, and measuring which content generates enquiries. Reply "unsubscribe" to any email or write to the address above.</li>
+<li><b>Sharing:</b> only as needed for the service you asked for, with parties to your transaction, and with service providers acting on our behalf (Jotform, Google, WhatsApp, contact-management tools), some of which may store data outside Mexico. We do not sell personal data.</li>
+<li><b>Your rights:</b> you may access, rectify, cancel or object to the use of your data, or withdraw consent, by writing to the address above.</li></ul>"""
+    body = (es + en).replace("{EMAIL}", EMAIL)
+    page = head(f"Aviso de privacidad · Privacy notice | {NAME}", "Aviso de privacidad de Jorge Ángel Mejía Hernández, asesor inmobiliario internacional en Tulum: qué datos tratamos, para qué y cómo ejercer sus derechos.", url, None, p, "privacy").replace('<html lang="en">', '<html lang="es">', 1) + f"""
+<main><article class="narrow">{body}</article></main>""" + foot("privacy", p)
+    d = os.path.join(OUT, "privacidad"); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w").write(page)
+
 
 def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
@@ -218,7 +256,7 @@ def build():
 <main><article class="narrow"><p class="kicker">{e(a['section'])}{series}</p><h1>{e(a['title'])}</h1>
 <p class="meta">By {NAME} · {a['date']}</p>{md(a['body'])}{a.get('cta_extra','')}{faq_html}
 <div class="author"><div><b>{NAME}</b><p>International real estate advisor. Real estate experience in the Riviera Maya since 2012; hospitality and marketing background since 2007. English and Spanish.</p></div></div>
-{nav}</article>{cta(a.get('cta_title','Find your place in Tulum'), src)}</main>""" + foot(src)
+{nav}</article>{cta(a.get('cta_title','Find your place in Tulum'), src)}</main>""" + foot(src, p)
         d = os.path.join(OUT, "insights", a["slug"]); os.makedirs(d)
         open(os.path.join(d, "index.html"), "w").write(page)
     # home
@@ -233,8 +271,22 @@ def build():
             cs += f'<a class="card" href="insights/{a["slug"]}/index.html"><p class="kicker"><span class="num">{n:02d}</span> · {e(a["section"])}</p><h3>{e(a["title"])}</h3><p>{e(a["desc"])}</p></a>'
         cards.append(cs)
     grid = "".join(cards)
+    # Standalone pages written by hand (listed in editorial_meta.json "standalone") are copied
+    # unchanged from the published site and listed on the homepage, llms.txt, the index and the sitemap.
+    meta = json.load(open(os.path.join(HERE, "editorial_meta.json")))
+    standalone = meta.get("standalone", [])
+    repo = os.path.dirname(HERE)
+    for st in standalone:
+        src_path = os.path.join(repo, st["path"]); dst = os.path.join(OUT, st["path"])
+        if os.path.isdir(src_path): shutil.copytree(src_path, dst)
+        elif os.path.exists(src_path):
+            os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(src_path, dst)
+        else: raise SystemExit(f"standalone page missing: {st['path']}")
+    listed = [st for st in standalone if st.get("title")]
+    grid = "".join(f'<a class="card" href="{st["path"]}index.html"><p class="kicker">{e(st["kicker"])}</p><h3>{e(st["title"])}</h3><p>{e(st["card_desc"])}</p></a>' for st in listed) + grid
     lst = "".join(f'<a class="pcard" href="properties/{l["slug"]}/index.html"><img src="img/{l["slug"]}-1.jpg" alt="{e(l["name"])}, {e(l["place"])}" loading="lazy"><p class="kicker" style="margin:0">{e(l["place"])}</p><h3>{e(l["name"])}</h3><p class="price">{e(l["price"])}</p>{price_validity(l)}</a>' for l in LISTINGS)
     build_properties()
+    build_privacy()
     # Homepage text, metadata and schema live in templates/home.html (edit them there).
     home = open(os.path.join(HERE, "templates", "home.html")).read()
     home = home.replace("[[CARDS]]", grid).replace("[[PCARDS]]", lst)
@@ -255,17 +307,19 @@ def build():
             open(os.path.join(OUT, rel), "w").write(txt)
     # llms.txt: header and notes in templates/llms.txt; article and property lists generated.
     llms = open(os.path.join(HERE, "templates", "llms.txt")).read()
-    ins = "".join(f"- [{a['title']}]({BASE}/insights/{a['slug']}/)\n" for a in sorted(ordered, key=lambda a: a["slug"]))
+    ins = "".join(f"- [{t}]({u})\n" for t, u in sorted([(a['title'], f"{BASE}/insights/{a['slug']}/") for a in ordered] + [(st["title"], f"{BASE}/{st['path']}") for st in listed], key=lambda x: x[1]))
     props = "".join(f"- {BASE}/properties/{l['slug']}/\n" for l in sorted(LISTINGS, key=lambda l: l["slug"]))
     open(os.path.join(OUT, "llms.txt"), "w").write(llms.replace("[[INSIGHTS]]\n", ins).replace("[[PROPERTIES]]\n", props))
     # editorial-index.json: owner and external items in editorial_meta.json; articles generated.
-    meta = json.load(open(os.path.join(HERE, "editorial_meta.json")))
     idx = {"schema_version": meta["schema_version"], "generated_at": max(a["date"] for a in ordered), "owner": meta["owner"],
            "articles": [{"title": a["title"], "topic": a["section"], "summary": a["desc"], "published_at": a["date"],
                          "url": f"{BASE}/insights/{a['slug']}/", "source": "website", "author": NAME, "language": "en"} for a in ordered]}
-    idx.update({k: v for k, v in meta.items() if k not in idx})
+    idx["articles"] = [{"title": st["title"], "topic": st["topic"], "summary": st["summary"], "published_at": st["date"],
+                        "url": f"{BASE}/{st['path']}", "source": "website", "author": NAME, "language": "en"} for st in listed] + idx["articles"]
+    idx["generated_at"] = max([idx["generated_at"]] + [st["date"] for st in listed])
+    idx.update({k: v for k, v in meta.items() if k not in idx and k != "standalone"})
     open(os.path.join(OUT, "editorial-index.json"), "w").write(json.dumps(idx, ensure_ascii=False, indent=2) + "\n")
-    urls = [BASE+"/"] + [f"{BASE}/insights/{a['slug']}/" for a in ordered] + [f"{BASE}/properties/{l['slug']}/" for l in LISTINGS] + [f"{BASE}/es/"]
+    urls = [BASE+"/"] + [f"{BASE}/{st['path']}" for st in listed] + [f"{BASE}/insights/{a['slug']}/" for a in ordered] + [f"{BASE}/properties/{l['slug']}/" for l in LISTINGS] + [f"{BASE}/es/"]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     print(len(ordered), "articles built in", OUT)

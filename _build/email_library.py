@@ -7,17 +7,20 @@ the same layout as the Seven Moments set, and merges them into email/index.json.
 
 Run from the repo root:  python3 _build/email_library.py
 Facts used here were researched on 2026-11-16; sources are printed in each email.
+Rebranded 2026-12-28: Jorge no longer works with Engel & Völkers; templates carry his own name, email and privacy notice.
 """
 import html, json, os
 
-BASE = "https://jorgeangelmejia-ev.github.io"
+BASE = "https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io"
+EMAIL = "topdog213@gmail.com"
 FORM = "https://form.jotform.com/263176099225059"
 WA = "https://wa.me/message/A6LXEFOC6VP3D1"
 LI = "https://www.linkedin.com/in/jorge1mejia/"
-ADDR = "Engel & Völkers Tulum · LT B88, Itzama, Aldea Zama Manzana 26, 77760 Tulum, Q.R., Mexico"
+ADDR = "Jorge Ángel Mejía Hernández · International Real Estate Advisor · Tulum, Quintana Roo, Mexico"
 NAME = "Jorge Ángel Mejía"
-# Privacy notice of the E&V Tulum shop (controller). Replace with the Mexican aviso de privacidad URL once adopted.
-PRIVACY = "https://evtulum.com/terms-and-conditions"
+# Jorge's own aviso de privacidad (he is the data controller), published by build.py at /privacidad/.
+PRIVACY = BASE + "/privacidad/"
+OLD_PRIVACY = "https://evtulum.com/terms-and-conditions"
 PRIV_LABEL = {"en": "Privacy notice", "es": "Aviso de privacidad"}
 
 FONT = "font-family:Arial,Helvetica,sans-serif;"
@@ -30,14 +33,14 @@ REASON = {
                "es": "Recibe este correo porque nos contactó para vender o valuar una propiedad."},
     "b2b": {"en": "You are receiving this as a real estate professional we have been in contact with.",
             "es": "Recibe este correo como profesional inmobiliario con quien hemos estado en contacto."},
-    "client": {"en": "You are receiving this as a client of Engel & Völkers Tulum.",
-               "es": "Recibe este correo como cliente de Engel & Völkers Tulum."},
+    "client": {"en": "You are receiving this because we have worked together on a property in the Riviera Maya.",
+               "es": "Recibe este correo porque hemos trabajado juntos en una propiedad en la Riviera Maya."},
 }
 UNSUB = {"en": 'Reply "unsubscribe" to stop receiving these emails.',
          "es": 'Responda "baja" para dejar de recibir estos correos.'}
 DISCLAIMER = {"en": "General information, not legal or tax advice. Rules change; your notary and accountant confirm what applies to your case.",
               "es": "Información general, no constituye asesoría legal ni fiscal. Las reglas cambian; su notario y su contador confirman lo que aplica a su caso."}
-SIGN = {"en": f"{NAME} · Sales Manager", "es": f"{NAME} · Gerente de Ventas"}
+SIGN = {"en": f"{NAME} · International Real Estate Advisor", "es": f"{NAME} · Asesor Inmobiliario Internacional"}
 
 
 def e(s):
@@ -72,8 +75,8 @@ def render(t, lang):
         rows.append(f'<tr><td style="padding:0 40px 28px 40px;{FONT}font-size:14px;color:#333333;">→ <a href="{c["read"][1]}" target="_blank" style="color:#1a1a1a;">{e(c["read"][0])}</a></td></tr>')
     rows.append('<tr><td style="padding:0 40px;"><div style="height:1px;line-height:1px;background:#dddddd;font-size:1px;">&nbsp;</div></td></tr>')
     rows.append(f'<tr><td style="padding:20px 40px 4px 40px;font-family:Georgia,\'Times New Roman\',serif;font-size:16px;color:#1a1a1a;">{e(SIGN[lang])}</td></tr>')
-    rows.append(f'<tr><td style="padding:0 40px 20px 40px;{FONT}font-size:13px;line-height:20px;color:#555555;"><a href="{WA}" style="color:#555555;">WhatsApp</a> &nbsp;·&nbsp; <a href="{BASE}" style="color:#555555;">jorgeangelmejia-ev.github.io</a> &nbsp;·&nbsp; <a href="{LI}" style="color:#555555;">LinkedIn</a></td></tr>')
-    foot = e(ADDR) + "<br>" + ("Each Engel & Völkers shop is independently owned and operated." if lang == "en" else "Cada oficina Engel & Völkers es de propiedad y operación independiente.")
+    rows.append(f'<tr><td style="padding:0 40px 20px 40px;{FONT}font-size:13px;line-height:20px;color:#555555;"><a href="{WA}" style="color:#555555;">WhatsApp</a> &nbsp;·&nbsp; <a href="{BASE}/" style="color:#555555;">Website</a> &nbsp;·&nbsp; <a href="mailto:{EMAIL}" style="color:#555555;">{EMAIL}</a> &nbsp;·&nbsp; <a href="{LI}" style="color:#555555;">LinkedIn</a></td></tr>')
+    foot = e(ADDR)
     if t.get("sources"):
         foot += "<br>" + ("Sources: " if lang == "en" else "Fuentes: ") + " · ".join(f'<a href="{u}" style="color:#888888;">{e(n)}</a>' for n, u in t["sources"])
     if t.get("legal"):
@@ -90,8 +93,6 @@ def render(t, lang):
 
 
 # ---------------------------------------------------------------- sources
-S_EV = ("Engel & Völkers, About us (2026)", "https://www.engelvoelkers.com/es/en/company/about-us")
-S_GG = ("GG Media Kit", "https://a.storyblok.com/f/209096/x/1c9692fbbc/gg-mediakit_2027_eng.pdf")
 S_LISR160 = ("LISR Art. 160", "https://mley.mx/LISR/articulo/160/")
 S_LISR158 = ("LISR Art. 158", "https://mley.mx/LISR/articulo/158/")
 S_GAIN = ("El Imparcial / SAT, May 2026", "https://www.elimparcial.com/dinero/2026/05/09/sat-explica-cuando-debes-pagar-isr-por-vender-una-casa-en-mexico-y-en-que-casos-puedes-evitar-legalmente-el-impuesto/")
@@ -126,14 +127,14 @@ T.append(dict(key="S0", track="Seller", audience="seller", day=0, img=("villa-hu
           pre="A clear valuation first, a decision later, no obligation.", kicker="Welcome", headline="A valuation first, a decision later",
           paras=["Thank you for reaching out about your property. Before anyone talks about listing, you deserve a clear view of what it is worth today and why.",
                  "Here is how I work: a short conversation about the home and your plans, a comparative market analysis built on closed and asking prices in your area, and an honest recommendation, including when the right answer is to wait.",
-                 "Over the next weeks I will send a few short notes: how we price, how Engel & Völkers markets a home internationally, what the tax and notary side looks like, and how to prepare. Reply to any of them and I will answer personally."],
-          cta=("Request your valuation", WA), link2=("Or reply to this email with the address", "mailto:jorge.mejia@engelvoelkers.com")),
+                 "Over the next weeks I will send a few short notes: how I price, how I market a home to international buyers, what the tax and notary side looks like, and how to prepare. Reply to any of them and I will answer personally."],
+          cta=("Request your valuation", WA), link2=("Or reply to this email with the address", "mailto:" + EMAIL)),
   es=dict(name="Vendedor 0 · Bienvenida", subject="#lead_first_name#, sobre su propiedad: lo que sigue",
           pre="Primero una valuación clara, después una decisión, sin compromiso.", kicker="Bienvenida", headline="Primero la valuación, después la decisión",
           paras=["Gracias por escribirnos sobre su propiedad. Antes de hablar de ponerla en venta, usted merece una visión clara de cuánto vale hoy y por qué.",
                  "Así trabajo: una conversación breve sobre la propiedad y sus planes, un análisis comparativo de mercado con precios de cierre y de oferta en su zona, y una recomendación honesta, incluso cuando lo correcto es esperar.",
-                 "En las próximas semanas le enviaré algunas notas breves: cómo fijamos el precio, cómo Engel & Völkers promueve una propiedad a nivel internacional, el lado fiscal y notarial, y cómo prepararse. Puede responder a cualquiera y le contestaré personalmente."],
-          cta=("Solicite su valuación", WA), link2=("O responda a este correo con la dirección", "mailto:jorge.mejia@engelvoelkers.com"))))
+                 "En las próximas semanas le enviaré algunas notas breves: cómo fijo el precio, cómo promuevo una propiedad ante compradores internacionales, el lado fiscal y notarial, y cómo prepararse. Puede responder a cualquiera y le contestaré personalmente."],
+          cta=("Solicite su valuación", WA), link2=("O responda a este correo con la dirección", "mailto:" + EMAIL))))
 
 T.append(dict(key="S1", track="Seller", audience="seller", day=2, img=("casa-mila", 1, "Casa Mila, Tulum"),
   en=dict(name="Seller 1 · Pricing", subject="How a Tulum home is priced, honestly",
@@ -149,22 +150,22 @@ T.append(dict(key="S1", track="Seller", audience="seller", day=2, img=("casa-mil
                  "Usted verá la evidencia detrás de cada cifra y decidirá la estrategia."],
           cta=("Solicite su valuación", WA), read=R_SELL_ES)))
 
-T.append(dict(key="S2", track="Seller", audience="seller", day=5, img=("casa-carolina", 1, "Casa Carolina, Tulum"), sources=[S_EV, S_GG],
+T.append(dict(key="S2", track="Seller", audience="seller", day=5, img=("casa-carolina", 1, "Casa Carolina, Tulum"),
   en=dict(name="Seller 2 · Global reach", subject="Who will see your home, and where",
-          pre="One local advisor, an international network behind the listing.", kicker="Reach", headline="Your buyer may not live in Mexico",
+          pre="Local work, marketed to the places your buyer actually lives.", kicker="Reach", headline="Your buyer may not live in Mexico",
           paras=["Most buyers of homes like yours in Tulum come from abroad, so the question is not only how a listing looks, but who sees it and who brings them."],
-          list=["Engel & Völkers reports more than 1,100 locations in over 35 countries on five continents, founded in Hamburg in 1977.",
-                "GG, the brand's lifestyle magazine, is published in several language editions and reports roughly one million readers per edition.",
-                "Advisors across the network refer qualified buyers to the local shop, and Private Office supports discreet, high-value sales."],
-          after=["I combine that reach with local work: professional photography, a dedicated property page, and direct introductions to partner shops in the markets your buyer is most likely to come from."],
+          list=["A dedicated property page on my website, written for international buyers, with professional photography and full specifications.",
+                "Market-intelligence articles and LinkedIn content written for buyers in the United States, Canada and other feeder markets, with your home placed where it fits.",
+                "Cross-border referrals with real estate advisors in the markets your buyer is most likely to come from."],
+          after=["Every enquiry comes to me directly, and I qualify it before I bring it to you."],
           cta=("Talk through a marketing plan", WA)),
   es=dict(name="Vendedor 2 · Alcance global", subject="Quién verá su propiedad, y desde dónde",
-          pre="Un asesor local con una red internacional detrás.", kicker="Alcance", headline="Su comprador quizá no viva en México",
+          pre="Trabajo local, comercializado donde realmente vive su comprador.", kicker="Alcance", headline="Su comprador quizá no viva en México",
           paras=["La mayoría de los compradores de propiedades como la suya en Tulum vienen del extranjero; por eso la pregunta no es solo cómo se ve un anuncio, sino quién lo ve y quién lo trae."],
-          list=["Engel & Völkers reporta más de 1,100 ubicaciones en más de 35 países de cinco continentes; fue fundada en Hamburgo en 1977.",
-                "GG, la revista de estilo de vida de la marca, se publica en varias ediciones de idioma y reporta alrededor de un millón de lectores por edición.",
-                "Asesores de toda la red refieren compradores calificados a la oficina local, y Private Office apoya ventas discretas de alto valor."],
-          after=["Combino ese alcance con trabajo local: fotografía profesional, una página dedicada a la propiedad y presentaciones directas a oficinas aliadas en los mercados de donde probablemente venga su comprador."],
+          list=["Una página dedicada a la propiedad en mi sitio web, escrita para compradores internacionales, con fotografía profesional y especificaciones completas.",
+                "Artículos de inteligencia de mercado y contenido en LinkedIn dirigidos a compradores de Estados Unidos, Canadá y otros mercados de origen, con su propiedad donde encaje.",
+                "Referencias transfronterizas con asesores inmobiliarios en los mercados de donde probablemente venga su comprador."],
+          after=["Cada consulta llega directamente a mí, y la califico antes de presentársela."],
           cta=("Hablemos de un plan de comercialización", WA))))
 
 T.append(dict(key="S3", track="Seller", audience="seller", day=9, img=None, legal=True, sources=[S_LISR160, S_GAIN, S_EXEMPT],
@@ -223,13 +224,13 @@ T.append(dict(key="B0", track="Broker", audience="b2b", day=0, img=("kokoon-vill
           pre="A local partner for buyers and sellers you refer to the Riviera Maya.", kicker="Partners", headline="A local partner in Tulum",
           greet="Dear #lead_first_name#,",
           paras=["When your clients look at Tulum, they need someone on the ground who checks title and permits, knows which developers deliver, and tells them plainly when a project does not fit.",
-                 "That is my role at Engel & Völkers Tulum. I work in English and Spanish, alongside colleagues serving Russian- and Polish-speaking buyers, and I keep the referring advisor informed at every step."],
+                 "That is my role in Tulum. I work in English and Spanish, and I keep the referring advisor informed at every step."],
           cta=("Set up a 15-minute call", WA), read=R_Q3),
   es=dict(name="Agente 0 · Presentación", subject="Sus clientes en Tulum, atendidos localmente",
           pre="Un aliado local para compradores y vendedores que refiera a la Riviera Maya.", kicker="Aliados", headline="Un aliado local en Tulum",
           greet="Estimado/a #lead_first_name#:",
           paras=["Cuando sus clientes miran Tulum necesitan a alguien en sitio que revise título y permisos, sepa qué desarrolladores cumplen y les diga con claridad cuando un proyecto no les conviene.",
-                 "Ese es mi papel en Engel & Völkers Tulum. Trabajo en español e inglés, junto con colegas que atienden a compradores de habla rusa y polaca, y mantengo informado al asesor que refiere en cada paso."],
+                 "Ese es mi papel en Tulum. Trabajo en español e inglés, y mantengo informado al asesor que refiere en cada paso."],
           cta=("Agendemos 15 minutos", WA), read=R_Q3_ES)))
 
 T.append(dict(key="B1", track="Broker", audience="b2b", day=4, img=None,
@@ -344,37 +345,19 @@ T.append(dict(key="L-LIFE", track="Library", audience="buyer", day=None, img=("v
 
 T.append(dict(key="L-BIO", track="Library", audience="buyer", day=None, img=None,
   en=dict(name="Library · Advisor bio (Jorge)", subject="A little about who you are speaking with",
-          pre="Nearly 20 years in Tulum, and why that matters to you.", kicker="Your advisor", headline="Who you are speaking with",
-          paras=["I am Jorge Ángel Mejía, Sales Manager at Engel & Völkers Tulum. I left Mexico City for Tulum almost 20 years ago, after a career in hospitality, leisure and marketing.",
+          pre="Riviera Maya real estate since 2012, and why that matters to you.", kicker="Your advisor", headline="Who you are speaking with",
+          paras=["I am Jorge Ángel Mejía, an international real estate advisor in Tulum and the Riviera Maya. I have worked in Riviera Maya real estate since 2012, after a career in hospitality, leisure and marketing.",
                  "I have worked in leisure and hospitality real estate since 2002, with consulting experience in the United States, Canada, Southeast Asia, Ireland, Uruguay and Mexico. My focus is Tulum, the Riviera Maya and Cancún: branded residences, market analysis and valuations.",
-                 "Our team also includes colleagues who advise Russian- and Polish-speaking buyers in their own language."],
+                 "I work in English and Spanish, and every enquiry is handled by me personally."],
           cta=("Schedule a 15-minute call", FORM), read=R_ADV),
   es=dict(name="Biblioteca · Perfil del asesor (Jorge)", subject="Un poco sobre quién le atiende",
-          pre="Casi 20 años en Tulum, y por qué eso le importa.", kicker="Su asesor", headline="Quién le atiende",
-          paras=["Soy Jorge Ángel Mejía, Gerente de Ventas en Engel & Völkers Tulum. Dejé la Ciudad de México por Tulum hace casi 20 años, después de una carrera en hospitalidad, turismo y marketing.",
+          pre="En bienes raíces de la Riviera Maya desde 2012, y por qué eso le importa.", kicker="Su asesor", headline="Quién le atiende",
+          paras=["Soy Jorge Ángel Mejía, asesor inmobiliario internacional en Tulum y la Riviera Maya. Trabajo en bienes raíces en la Riviera Maya desde 2012, después de una carrera en hospitalidad, turismo y marketing.",
                  "Trabajo en bienes raíces turísticos y de hospitalidad desde 2002, con experiencia de consultoría en Estados Unidos, Canadá, el Sudeste Asiático, Irlanda, Uruguay y México. Me especializo en Tulum, la Riviera Maya y Cancún: residencias de marca, análisis de mercado y valuaciones.",
-                 "Nuestro equipo incluye también colegas que asesoran en su propio idioma a compradores de habla rusa y polaca."],
+                 "Trabajo en español e inglés, y atiendo personalmente cada consulta."],
           cta=("Agende una llamada de 15 minutos", FORM), read=R_ADV_ES)))
 
-T.append(dict(key="L-NETWORK", track="Library", audience="buyer", day=None, img=("miraluna-ph-335", 1, "Miraluna PH 335, Tulum"), sources=[S_EV, S_GG],
-  en=dict(name="Library · The Engel & Völkers network", subject="What the Engel & Völkers network means for you",
-          pre="A local advisor, a network on five continents.", kicker="Network", headline="One advisor, a network behind it",
-          paras=["Buying abroad is easier when the firm on the ground is also present where you live."],
-          list=["Engel & Völkers was founded in Hamburg in 1977 and reports more than 1,100 locations in over 35 countries.",
-                "If you also own or plan to sell a home elsewhere, I can introduce you to a colleague in that market.",
-                "Private Office offers discreet, tailored advice for high-value purchases across the network.",
-                "Each shop is independently owned and operated, and works to the same brand standards."],
-          after=["In Tulum, that means local knowledge with an international standard of service."],
-          cta=("Speak with Jorge", FORM)),
-  es=dict(name="Biblioteca · La red Engel & Völkers", subject="Lo que la red Engel & Völkers significa para usted",
-          pre="Un asesor local, una red en cinco continentes.", kicker="Red", headline="Un asesor, y una red detrás",
-          paras=["Comprar en el extranjero es más sencillo cuando la firma local también está presente donde usted vive."],
-          list=["Engel & Völkers fue fundada en Hamburgo en 1977 y reporta más de 1,100 ubicaciones en más de 35 países.",
-                "Si también tiene o planea vender una propiedad en otro lugar, puedo presentarle a un colega en ese mercado.",
-                "Private Office ofrece asesoría discreta y a la medida para compras de alto valor en toda la red.",
-                "Cada oficina es de propiedad y operación independiente, y trabaja con los mismos estándares de marca."],
-          after=["En Tulum, eso significa conocimiento local con un estándar de servicio internacional."],
-          cta=("Hable con Jorge", FORM))))
+# L-NETWORK (the Engel & Völkers network) was retired on 2026-12-28 when Jorge left E&V.
 
 # ================================================================ PAST CLIENTS / SPHERE
 T.append(dict(key="P1", track="Past client", audience="client", day=None, img=None,
@@ -410,6 +393,10 @@ def add_privacy_to_existing(out):
             continue
         path = os.path.join(out, fn)
         h = open(path, encoding="utf-8").read()
+        if OLD_PRIVACY in h:
+            h = h.replace(f'<a href="{OLD_PRIVACY}" style="color:#888888;">{OLD_PRIVACY.split("//")[1]}</a>',
+                          f'<a href="{PRIVACY}" style="color:#888888;">{PRIVACY.split("//")[1]}</a>')
+            open(path, "w", encoding="utf-8").write(h); n += 1
         if PRIVACY in h:
             continue
         for lang, marker in (("en", "<br>You are receiving"), ("es", "<br>Recibe este correo")):
