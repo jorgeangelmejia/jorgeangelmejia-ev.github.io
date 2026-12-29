@@ -224,13 +224,13 @@ T.append(dict(key="B0", track="Broker", audience="b2b", day=0, img=("kokoon-vill
           pre="A local partner for buyers and sellers you refer to the Riviera Maya.", kicker="Partners", headline="A local partner in Tulum",
           greet="Dear #lead_first_name#,",
           paras=["When your clients look at Tulum, they need someone on the ground who checks title and permits, knows which developers deliver, and tells them plainly when a project does not fit.",
-                 "That is my role in Tulum. I work in English and Spanish, and I keep the referring advisor informed at every step."],
+                 "That is my role in Tulum. I work in English and Spanish, alongside a colleague who serves Russian-speaking buyers, and I keep the referring advisor informed at every step."],
           cta=("Set up a 15-minute call", WA), read=R_Q3),
   es=dict(name="Agente 0 · Presentación", subject="Sus clientes en Tulum, atendidos localmente",
           pre="Un aliado local para compradores y vendedores que refiera a la Riviera Maya.", kicker="Aliados", headline="Un aliado local en Tulum",
           greet="Estimado/a #lead_first_name#:",
           paras=["Cuando sus clientes miran Tulum necesitan a alguien en sitio que revise título y permisos, sepa qué desarrolladores cumplen y les diga con claridad cuando un proyecto no les conviene.",
-                 "Ese es mi papel en Tulum. Trabajo en español e inglés, y mantengo informado al asesor que refiere en cada paso."],
+                 "Ese es mi papel en Tulum. Trabajo en español e inglés, junto con una colega que atiende a compradores de habla rusa, y mantengo informado al asesor que refiere en cada paso."],
           cta=("Agendemos 15 minutos", WA), read=R_Q3_ES)))
 
 T.append(dict(key="B1", track="Broker", audience="b2b", day=4, img=None,
@@ -348,13 +348,13 @@ T.append(dict(key="L-BIO", track="Library", audience="buyer", day=None, img=None
           pre="Riviera Maya real estate since 2012, and why that matters to you.", kicker="Your advisor", headline="Who you are speaking with",
           paras=["I am Jorge Ángel Mejía, an international real estate advisor in Tulum and the Riviera Maya. I have worked in Riviera Maya real estate since 2012, after a career in hospitality, leisure and marketing.",
                  "I have worked in leisure and hospitality real estate since 2002, with consulting experience in the United States, Canada, Southeast Asia, Ireland, Uruguay and Mexico. My focus is Tulum, the Riviera Maya and Cancún: branded residences, market analysis and valuations.",
-                 "I work in English and Spanish, and every enquiry is handled by me personally."],
+                 "I work in English and Spanish, and a colleague advises Russian-speaking buyers in their own language."],
           cta=("Schedule a 15-minute call", FORM), read=R_ADV),
   es=dict(name="Biblioteca · Perfil del asesor (Jorge)", subject="Un poco sobre quién le atiende",
           pre="En bienes raíces de la Riviera Maya desde 2012, y por qué eso le importa.", kicker="Su asesor", headline="Quién le atiende",
           paras=["Soy Jorge Ángel Mejía, asesor inmobiliario internacional en Tulum y la Riviera Maya. Trabajo en bienes raíces en la Riviera Maya desde 2012, después de una carrera en hospitalidad, turismo y marketing.",
                  "Trabajo en bienes raíces turísticos y de hospitalidad desde 2002, con experiencia de consultoría en Estados Unidos, Canadá, el Sudeste Asiático, Irlanda, Uruguay y México. Me especializo en Tulum, la Riviera Maya y Cancún: residencias de marca, análisis de mercado y valuaciones.",
-                 "Trabajo en español e inglés, y atiendo personalmente cada consulta."],
+                 "Trabajo en español e inglés, y una colega asesora en su propio idioma a compradores de habla rusa."],
           cta=("Agende una llamada de 15 minutos", FORM), read=R_ADV_ES)))
 
 # L-NETWORK (the Engel & Völkers network) was retired on 2026-12-28 when Jorge left E&V.
