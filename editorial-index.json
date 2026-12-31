@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-31",
   "owner": {
     "name": "Jorge Ángel Mejía Hernández",
     "title": "International Real Estate Advisor | Market Intelligence & Business Development",
@@ -20,6 +20,26 @@
     "description": "Jorge Ángel Mejía Hernández writes about luxury real estate, market intelligence and cross-border property decisions in Tulum and the Riviera Maya, drawing on real estate experience since 2012 and a background in hospitality, advertising and business development."
   },
   "articles": [
+    {
+      "title": "Buying in Tulum After the Boom: A Home, Not a Projection",
+      "topic": "Buying Well",
+      "summary": "What the 2026 market data shows and how to distinguish a second home you will use from a rental business.",
+      "published_at": "2026-12-30",
+      "url": "https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/insights/buy-tulum-home-not-projection/",
+      "source": "website",
+      "author": "Jorge Ángel Mejía",
+      "language": "en"
+    },
+    {
+      "title": "Comprar en Tulum después del auge: un hogar, no una proyección",
+      "topic": "Buying Well",
+      "summary": "Cómo distinguir una segunda residencia de una proyección financiera y evaluar el mercado de reventa de Tulum.",
+      "published_at": "2026-12-30",
+      "url": "https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/es/insights/comprar-en-tulum-un-hogar-no-una-proyeccion/",
+      "source": "website",
+      "author": "Jorge Ángel Mejía",
+      "language": "es"
+    },
     {
       "title": "The Luxury Brand Paradox: When Prestige Becomes a Substitute for Business Strategy",
       "topic": "Business Development & Leadership",
@@ -146,6 +166,16 @@
       "summary": "Buying beachfront in Tulum? What Ibiza, Mykonos and Miami buyers should check first: the fideicomiso, the 20-metre federal zone and Jaguar Park rules.",
       "published_at": "2026-12-07",
       "url": "https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/insights/tulum-beachfront-buying-guide-ibiza-mykonos-miami-buyers/",
+      "source": "website",
+      "author": "Jorge Ángel Mejía",
+      "language": "en"
+    },
+    {
+      "title": "Can Canadians Rent Out a Tulum Condo? Taxes, Registration and CRA Reporting in 2027",
+      "topic": "Buying Well",
+      "summary": "Can Canadians rent out a Tulum condo? Mexican tax on rent, Quintana Roo registration and lodging tax, and what the CRA expects you to report.",
+      "published_at": "2026-12-31",
+      "url": "https://jorgeangelmejia.github.io/jorgeangelmejia-ev.github.io/insights/canadians-renting-out-tulum-condo-taxes-cra/",
       "source": "website",
       "author": "Jorge Ángel Mejía",
       "language": "en"

@@ -52,6 +52,30 @@
   ],
   "standalone": [
     {
+      "path": "insights/buy-tulum-home-not-projection/",
+      "kicker": "New · Buying Well · English",
+      "title": "Buying in Tulum After the Boom: A Home, Not a Projection",
+      "card_desc": "What the 2026 market data shows and how to distinguish a second home you will use from a rental business.",
+      "summary": "What the 2026 market data shows and how to distinguish a second home you will use from a rental business.",
+      "topic": "Buying Well",
+      "date": "2026-12-30",
+      "lastmod": "2026-12-30",
+      "language": "en",
+      "llms_label": "English"
+    },
+    {
+      "path": "es/insights/comprar-en-tulum-un-hogar-no-una-proyeccion/",
+      "kicker": "New · Buying Well · Español",
+      "title": "Comprar en Tulum después del auge: un hogar, no una proyección",
+      "card_desc": "Why the decision to buy a second home should start with how you will use it, not projected rental returns. Article in Spanish.",
+      "summary": "Cómo distinguir una segunda residencia de una proyección financiera y evaluar el mercado de reventa de Tulum.",
+      "topic": "Buying Well",
+      "date": "2026-12-30",
+      "lastmod": "2026-12-30",
+      "language": "es",
+      "llms_label": "Español"
+    },
+    {
       "path": "insights/the-luxury-brand-paradox/",
       "kicker": "New · Leadership & Market Intelligence",
       "title": "The Luxury Brand Paradox: When Prestige Becomes a Substitute for Business Strategy",

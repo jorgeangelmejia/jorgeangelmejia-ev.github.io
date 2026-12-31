@@ -713,6 +713,67 @@ faq=[("Are branded residences more expensive than private villas in the Riviera 
      ("Is there a direct flight from Chicago to Tulum?","Not at the time of writing. United has ended its Chicago service to Tulum International Airport. American, United and Frontier have flown O'Hare to Cancún nonstop, and most Chicago owners reach Tulum or Kanai by road from Cancún airport."),
      ("Can Americans buy a branded residence or beachfront villa in Mexico?","Yes. In Mexico's restricted coastal zone, foreign buyers typically hold residential property through a bank trust (fideicomiso) or a Mexican company. Confirm the structure, title and permits with a Mexican notary and your tax advisor."),
      ("What should I ask a branded residence developer before reserving?","Ask for the operating agreement, a current budget of recurring fees, separate delivery dates for the residence and amenities, rental programme terms and the resale rules, including any consent the developer or operator must give.")]),
+
+dict(slug="canadians-renting-out-tulum-condo-taxes-cra", section="Buying Well", date="2026-12-31",
+title="Can Canadians Rent Out a Tulum Condo? Taxes, Registration and CRA Reporting in 2027",
+desc="Can Canadians rent out a Tulum condo? Mexican tax on rent, Quintana Roo registration and lodging tax, and what the CRA expects you to report.",
+body="""Yes. A Canadian who owns a condo or villa in Tulum through a bank trust can rent it out when they are not using it. But rental income brings obligations in two countries: Mexico taxes rent from property located in Mexico, Quintana Roo requires short-term rentals to be registered and to pay lodging tax, and Canada taxes your worldwide income while giving a credit for Mexican tax paid. The rental can work. It only works when it is set up properly before the first guest arrives.
+
+This is not tax advice. It is a map of the questions to take to a Mexican accountant and your Canadian tax advisor, with the sources I used to draw it.
+
+## Who taxes the rent first, Mexico or Canada?
+
+Mexico does. Under Article 6 of the Canada–Mexico tax convention, signed in 2006, income from immovable property may be taxed in the country where the property is located. Canada then relieves the double taxation: Article 21 provides that Mexican tax on Mexican-source income is deducted from the Canadian tax on that same income, subject to Canadian law.
+
+In practice that means two filings, not one. The Mexican tax is paid in Mexico, and the Canadian return reports the same income with a credit.
+
+## How does Mexico tax a non-resident landlord?
+
+For owners who are not Mexican tax residents, the starting point is Article 158 of Mexico's income tax law (LISR). According to IDC Online, a Mexican tax publication, rent paid to a non-resident is subject to a 25% tax on the amount paid, withheld by the tenant when the tenant is a company. A non-resident may avoid that withholding by electing to pay tax on a net basis where a treaty allows it, which requires a notice to the SAT, Mexico's tax authority, renewed each year.
+
+The difference between 25% of gross rent and tax on net income can be large once maintenance fees, management and utilities are counted. Which option applies to your situation is a question for a Mexican accountant, not a booking platform.
+
+Platforms add their own layer. Airbnb's Mexico tax page states that hosts who do not provide a Mexican tax ID (RFC) can see withholding of up to 20% income tax and 16% VAT. Registering correctly is what gives access to lower rates and to credit for what was withheld.
+
+## What does Quintana Roo require from short-term rentals?
+
+The state treats short-term rentals as lodging. According to Grupo Animal (28 November 2026), owners must register the property in the state tourism registry (RETUR-Q) through the tourism ministry, Sedetur, display the registry folio in their listings, register in the federal National Tourism Registry (RNT), and hold municipal permits and state licensing.
+
+- Lodging tax: an academic review of Quintana Roo's lodging tax puts the general rate at 5% since the 2023 reform. A Mexican tax publication, El Contribuyente, reports 6% for stays booked through digital platforms. Sources disagree, so confirm the current rate with the state tax authority, SATQ.
+- Platform withholding: Airbnb and Booking withhold and remit the lodging tax on reservations made through them.
+- Coming in 2027: the same report says Quintana Roo's 11 municipalities, including Tulum, will take on regulating and collecting taxes on platform rentals, with each municipality setting its own scheme. Expect rules to change during the year.
+
+The registry gap is real. Grupo Animal reports that official registrations fell to 20,323 active rentals, down 33.5% from January, while independent listing counts are far higher. Unregistered supply is exactly what tighter municipal enforcement is designed to find.
+
+> A Tulum rental is not passive income until both tax authorities know about it. Before that, it is an unpriced risk.
+
+## What does the CRA expect from a Canadian owner?
+
+Canadian residents report income from sources inside and outside Canada. The CRA's guidance for snowbirds says to report all amounts in Canadian dollars and to keep records supporting rental income and expenses.
+
+- Foreign tax credit: if you paid Mexican tax on rental income reported in Canada, you may claim the federal foreign tax credit on Form T2209. The CRA says you generally claim the lesser of the foreign tax paid and the Canadian tax on that income, converting amounts at the Bank of Canada rate. Keep the official Mexican receipts.
+- Form T1135: a vacation property used primarily for personal use is not reportable, but the CRA treats a property rented with a reasonable expectation of profit for most of the year as specified foreign property, reportable when total cost exceeds C$100,000.
+- Residency: snowbirds who keep residential ties in Canada are usually treated as factual residents and taxed on world income. Long winters in Tulum do not change that on their own.
+
+## How should a Canadian buyer plan for this before purchase?
+
+The best time to decide on rental use is before you sign the promissory agreement, not after.
+
+- Confirm with the developer or condominium that short-term rental is permitted under the rules of the building.
+- Ask for actual occupancy and revenue figures, not projections, and underwrite with Mexican tax and lodging tax deducted.
+- Decide who will manage the unit, handle registrations and issue tax filings in Mexico.
+- Ask your notary and the bank trustee whether the fideicomiso terms raise any rental questions.
+- Agree with your Canadian advisor how you will document personal use versus rental days.
+
+A boutique condominium such as Encanto 204 in Aldea Zamá, a two-bedroom unit in a community of 15 residences listed at USD 215,000, is the kind of property Canadian buyers often evaluate for part-time use and part-time rental. The numbers only mean something once these costs are included.
+
+## The bottom line
+
+Renting out a Tulum home is legal and common among Canadian owners. The work is in the order of operations: ownership through the trust, a Mexican tax registration, state and federal tourism registration, a clear view of the lodging tax, and Canadian reporting with the foreign tax credit. If you would like a shortlist of properties where rental use is permitted and documented, send me a note through the form on this site.""",
+faq=[("Can a Canadian rent out a condo in Tulum?","Yes. Foreigners hold Tulum property through a bank trust (fideicomiso) and can rent it out, but Quintana Roo requires registration in the state tourism registry (RETUR-Q) and the federal tourism registry, plus lodging tax. Rental income is also taxable in Mexico and reportable in Canada."),
+     ("How much tax does a non-resident pay on rental income in Mexico?","According to IDC Online, rent paid to a non-resident under Article 158 of Mexico's income tax law is taxed at 25% of the amount paid, with a net-basis option where a treaty allows it. Confirm which applies with a Mexican accountant."),
+     ("Do I report Tulum rental income to the CRA?","Yes. Canadian residents report world income in Canadian dollars. If you paid Mexican tax on that income, you may claim the federal foreign tax credit on Form T2209. Confirm with your tax advisor."),
+     ("Does a rented Tulum property need to be reported on Form T1135?","The CRA says a property rented with a reasonable expectation of profit for most of the year is specified foreign property, reportable when total cost exceeds C$100,000. A home used primarily for personal use is not.")]),
 ]
 
 LISTINGS = [

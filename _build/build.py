@@ -307,7 +307,7 @@ def build():
             open(os.path.join(OUT, rel), "w").write(txt)
     # llms.txt: header and notes in templates/llms.txt; article and property lists generated.
     llms = open(os.path.join(HERE, "templates", "llms.txt")).read()
-    ins = "".join(f"- [{t}]({u})\n" for t, u in sorted([(a['title'], f"{BASE}/insights/{a['slug']}/") for a in ordered] + [(st["title"], f"{BASE}/{st['path']}") for st in listed], key=lambda x: x[1]))
+    ins = "".join(f"- [{t}]({u})\n" for t, u in sorted([(a['title'], f"{BASE}/insights/{a['slug']}/") for a in ordered] + [(st["title"], f"{BASE}/{st['path']}" + (f") ({st['llms_label']}" if st.get("llms_label") else "")) for st in listed], key=lambda x: x[1]))
     props = "".join(f"- {BASE}/properties/{l['slug']}/\n" for l in sorted(LISTINGS, key=lambda l: l["slug"]))
     open(os.path.join(OUT, "llms.txt"), "w").write(llms.replace("[[INSIGHTS]]\n", ins).replace("[[PROPERTIES]]\n", props))
     # editorial-index.json: owner and external items in editorial_meta.json; articles generated.
@@ -315,12 +315,13 @@ def build():
            "articles": [{"title": a["title"], "topic": a["section"], "summary": a["desc"], "published_at": a["date"],
                          "url": f"{BASE}/insights/{a['slug']}/", "source": "website", "author": NAME, "language": "en"} for a in ordered]}
     idx["articles"] = [{"title": st["title"], "topic": st["topic"], "summary": st["summary"], "published_at": st["date"],
-                        "url": f"{BASE}/{st['path']}", "source": "website", "author": NAME, "language": "en"} for st in listed] + idx["articles"]
+                        "url": f"{BASE}/{st['path']}", "source": "website", "author": NAME, "language": st.get("language", "en")} for st in listed] + idx["articles"]
     idx["generated_at"] = max([idx["generated_at"]] + [st["date"] for st in listed])
     idx.update({k: v for k, v in meta.items() if k not in idx and k != "standalone"})
     open(os.path.join(OUT, "editorial-index.json"), "w").write(json.dumps(idx, ensure_ascii=False, indent=2) + "\n")
     urls = [BASE+"/"] + [f"{BASE}/{st['path']}" for st in listed] + [f"{BASE}/insights/{a['slug']}/" for a in ordered] + [f"{BASE}/properties/{l['slug']}/" for l in LISTINGS] + [f"{BASE}/es/"]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>\n"
+    lm = {f"{BASE}/{st['path']}": f"<lastmod>{st['lastmod']}</lastmod>" for st in listed if st.get("lastmod")}
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc>{lm.get(u, '')}</url>" for u in urls) + "</urlset>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     print(len(ordered), "articles built in", OUT)
 

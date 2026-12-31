@@ -70,3 +70,4 @@ Log format: date · slug · audience · pillar (N/E/X/U/S).
 - 2026-12-07 · tulum-beachfront-buying-guide-ibiza-mykonos-miami-buyers · Global lifestyle buyers · U (Buying well)
 - 2026-12-13 · minneapolis-winter-wellness-home-tulum · Minneapolis · X (Wellness real estate)
 - 2026-12-28 · chicago-buyers-branded-residence-or-private-villa-riviera-maya · Chicago · X (Branded residences)
+- 2026-12-31 · canadians-renting-out-tulum-condo-taxes-cra · Canadians · U (Buying well)
